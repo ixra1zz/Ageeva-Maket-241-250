@@ -1,0 +1,17 @@
+#menu {
+	display: flex;
+}
+#menu a {
+	margin-right: 5px;
+	padding: 10px;
+	font: 15px Arial;
+	text-decoration: none;
+	color: #fafafa;
+	border: 1px solid rgb(21, 156, 4);
+	background-color: rgb(21, 156, 4);
+}
+#menu a:hover, #menu a.active {
+	color: rgb(21, 156, 4);
+	border: 1px solid rgb(21, 156, 4);
+	background-color: rgb(255, 255, 255);
+}
